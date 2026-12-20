@@ -125,15 +125,15 @@ windows-amd64.exe --depth 15 D:\webshell              :: 最大递归目录深�
 
 ## 下载与文件校验
 
-本版本直接发布各平台可执行文件。下载后建议先核对校验值，确认文件完整、未被篡改后再运行。
+巡隐WEBSHELL扫描软件V1.1.1版本直接发布各平台可执行文件。下载后建议先核对校验值，确认文件完整、未被篡改后再运行。
 
 | 文件 | 平台 / 架构 | 大小 | SHA256 | MD5 |
 | --- | --- | --- | --- | --- |
-| `windows-amd64.exe` | Windows / x86-64 | 23.79 MiB | `56dc4807e1d9810cecd0bb682412568436c3950704d2d20914e72eacad2c7f6c` | `5c820b3729156be486b6f5f3470e9cec` |
-| `linux-amd64` | Linux / x86-64 | 21.47 MiB | `6c05d5d748e9345a61121ac2986e71041eafce73102cad516104c71bed7e8b5f` | `e2adc28acbd98cdf22dab13bececbe68` |
-| `linux-arm64` | Linux / ARM64 | 19.94 MiB | `1c23ebc6e7667c09359fbed7e96fbd82a502b051061fada2ea9f6016941cb828` | `9ec4d34d5babe1e85919e640e5e91a5c` |
-| `darwin-amd64` | macOS / x86-64 | 21.93 MiB | `342f5362f522c4494242b85216629eef4d1619b5aece3d7f8c1a012c338bb0f3` | `7da8e1c9016f97dc33faee82535c81d0` |
-| `darwin-arm64` | macOS / Apple Silicon | 20.27 MiB | `61dbd3080d2733046602ad10091a2adae08b94850aa172c14783d9bc7379c614` | `b0095370c420e7df9adbff17c49bfdc5` |
+| `windows-amd64.exe` | Windows / x86-64 | 23.84 MiB | `c1dec5c7b0a8fccfc6c3ae7a36a88125bf02395e2ca51cd5f961271b19588258` | `4662a5f7f91880210f856a93865b7e6b` |
+| `linux-amd64` | Linux / x86-64 | 21.58 MiB | `e5e4d726cd29ded67f5a9f0d3890260b1efafcce51a41fcfbb5214ca66725c6e` | `d2f64f5db739152d3120f5e0e8ddfc77` |
+| `linux-arm64` | Linux / ARM64 | 19.94 MiB | `ca62273867538c30b8f2aaaf0aac5a140a1f7bfa9803a21130c915575d3736a1` | `3ba7f2f3794172d3ff83bd8816b2b3da` |
+| `darwin-amd64` | macOS / x86-64 | 21.88 MiB | `90d1fe6b44ec4809d1210c8a0a8afe29a33f8975ed874f9e7fed35241abcd134` | `a3159b3eba8aa3f4c248a73a82b7dac6` |
+| `darwin-arm64` | macOS / Apple Silicon | 20.35 MiB | `b09faff424c124f8a47d00f4df380ca8d229d1c01e628af9d0f7a0bb820d5b32` | `f4a22f4d9efc8a5f46d58f0d9b440056` |
 
 > **建议以 SHA256 为准**；MD5 仅便于与既有流程或报告中的 MD5 习惯对照，不作为完整性判断依据。校验值不一致的文件请勿运行。
 
